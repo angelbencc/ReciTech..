@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReciTech - Reciclaje Electrónico Responsable</title>
+    <link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo-area">
+                <img src="logo.jpg" alt="Logotipo ReciTech" class="logo-img">
+                <span class="brand-name">ReciTech</span>
+            </a>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Buscar">
+                <button id="searchBtn">Buscar</button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#que-es">¿Qué es?</a></li>
+                    <li><a href="#como-reciclar">¿Cómo reciclar?</a></li>
+                    <li><a href="#segunda-vida">Segunda Vida</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Transforma el Futuro Tecnológico</h1>
+            <p>Miles de dispositivos viejos terminan contaminando nuestro planeta. En <strong>ReciTech</strong> te ayudamos a darles un cierre responsable. ¡Súmate al cambio ecológico hoy mismo!</p>
+            <a href="#como-reciclar" class="btn-cta">¡Quiero Reciclar Ahora!</a>
+        </div>
+        <div class="hero-image-container">
+            <img src="inicio.jpg" alt="Invitación al reciclaje tecnológico" class="section-img">
+        </div>
+    </section>
+    <section id="que-es" class="about-section">
+        <div class="container">
+            <h2>¿Qué es la basura electrónica?</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>La basura electrónica o <strong>e-waste</strong> abarca todos aquellos dispositivos eléctricos o electrónicos que han sido desechados, tales como computadoras, teléfonos celulares y electrodomésticos.</p>
+                    <p>Estos residuos contienen materiales valiosos como oro y cobre, pero también compuestos peligrosos como <strong>plomo, mercurio y cadmio</strong> que contaminan gravemente el suelo si se tiran a la basura común.</p>
+                </div>
+                <div class="about-image">
+                    <img src="quees.jpg" alt="Dispositivos electrónicos desechados" class="section-img">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="como-reciclar" class="recycle-section">
+        <div class="container">
+            <h2>¿Cómo reciclar de forma correcta?</h2>
+            <div class="recycle-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Clasifica tus equipos</h3>
+                    <p>Separa los dispositivos que ya no sirven de los que aún encienden. Retira las baterías si es posible.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Borra tus datos</h3>
+                    <p>Por seguridad, realiza un respaldo de tu información y restablece de fábrica tus celulares o laptops.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Llévalo a ReciTech</h3>
+                    <p>Acude a cualquiera de nuestros centros de acopio autorizados para garantizar un desmantelamiento limpio.</p>
+                </div>
+            </div>
+            <div class="recycle-image-container">
+                <img src="como.jpg" alt="Pasos para reciclar correctamente" class="section-img">
+            </div>
+        </div>
+    </section>
+    <section id="segunda-vida" class="second-life">
+        <div class="container">
+            <h2>Dale una segunda vida</h2>
+            <div class="highlight-box">
+                <p>El mejor reciclaje es el que no tiene que procesarse desde cero. Antes de tirar un aparato, considera la <strong>reparación, actualización o la donación</strong> a escuelas o fundaciones.</p>
+                <div class="second-life-image">
+                    <img src="segunda.jpg" alt="Reutilización y segunda vida de componentes" class="section-img">
+                </div>
+                <div class="quiz-container">
+                    <h3>¿Tu dispositivo califica para una Segunda Vida?</h3>
+                    <p class="quiz-instruction">Responde esta pregunta rápida:</p>
+                    <div class="quiz-question">
+                        <p>¿El dispositivo electrónico enciende o tiene reparación económica sencilla?</p>
+                        <div class="quiz-buttons">
+                            <button class="btn-quiz" onclick="evaluarDispositivo(true)">Sí, funciona o se puede arreglar</button>
+                            <button class="btn-quiz btn-no" onclick="evaluarDispositivo(false)">No, está completamente inservible</button>
+                        </div>
+                    </div>
+                    <div id="quizResult" class="quiz-result"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <script src="pagin.js"></script>
+</body>
+</html>
